@@ -1,18 +1,19 @@
-name: thử nghiệm đọc file README #tên quy trình
+name: Thử nghiệm đọc file README #Tên quy trình
 
 on:
-  push: 
-    branches: [ "Main" ]
+  push:
+    branches: [ "main" ] #Chạy khi có code mới đẩy lên nhánh main
+
 jobs:
   thuc_hanh_doc_file:
-    runs-on: ubuntu-latest #Mượn máy ảo ubuntu của github để chạy
+    runs-on: ubuntu-latest #Mượn máy ảo Ubuntu của GitHub để chạy
 
     steps:
       - name: Bước 1 - Xin chào
-        run: echo"Hello Hutech!" #lệnh in ra màn hình 
+        run: echo "Hello HUTECH!" #Lệnh in ra màn hình
 
-      - name: Bước 2 - Tải code 
-        uses: actions/checkout@v6.0.2  #Robot tự động copy code vào máy ảo
+      - name: Bước 2 - Tải code
+        uses: actions/checkout@v6 #Robot tự động copy code vào máy ảo
 
-      - name: Bước 3 - Đọc file 
-        run: cat README.md #mở nội dung Readme để xem
+      - name: Bước 3 - Đọc file
+        run: cat README.md #Mở nội dung file README.md để xem
